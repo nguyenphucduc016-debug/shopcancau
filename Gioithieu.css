@@ -1,0 +1,86 @@
+*  {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.container {
+   margin: auto;
+   width: 1200px; 
+}
+header {
+    width: 100%;
+    background-image: url("image/tiêu\ đề.jpg");
+    height: 160px;
+    background-size: cover;      
+    background-position: center;  
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: space-between;    
+    align-items: center;          
+    padding: 0 30px;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    width: 100%;
+    background-color: #333;
+}
+
+nav ul li {
+    flex: 1;
+    text-align: center;
+}
+
+nav ul li a {
+    display: block;
+    padding: 14px 0;
+    font-size: 24px;
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    background-color: cyan;
+    color: black;
+}
+.logo {
+    text-align: center;
+}
+.logo img {
+    display: block;
+    margin: 0 auto; 
+}
+.logo span {
+    color: cyan;
+    font-size: 32px;
+    font-weight: bold;
+    align-items: center;
+    text-shadow: 2px 2px 4px black; 
+}
+.gioithieu {
+    width: 80%;
+    margin: 25px auto;
+    padding: 20px;
+    background-color: #e0ffff;
+    border: 1px solid #00aaaa;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.gioithieu h2 {
+    color: teal;
+}
+
+.gioithieu h3 {
+    color: blue;
+}
+
+.gioithieu ul {
+    display: inline-block;
+    text-align: left;
+}
+
+.gioithieu p:hover,
+.gioithieu li:hover {
+    color: red;
+}
